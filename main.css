@@ -404,6 +404,9 @@ nav{
 
 /* ------------------------------Contact---------------------Style-----------------------Start------------------ */
 
+.contact{
+    margin-bottom: 200px;
+}
 
 .contact-title{
     font-family: Plus Jakarta Sans;
@@ -521,6 +524,9 @@ form{
     background-color: #000000;
     margin-top: 200px;
     padding: 100px 112px 50px 112px;
+    width: 1440px;
+    margin: 0 auto;
+    position: relative;
 }
 
 .footer-list{
@@ -529,10 +535,7 @@ form{
 }
 
 .footer-item{
-    width: 161;
-    height: 294;
-    top: 100px;
-    left: 112px;
+    width: 161px;
     opacity: 1;
 }
 
@@ -574,6 +577,46 @@ form{
 
 .footer-link:active{
     opacity: 0.6;
+}
+
+.footer-w{
+    display: flex;
+    gap: 151px;
+    margin-bottom: 100px;
+    margin-right: 521px;
+}
+
+
+.smm{
+    position: absolute;
+    top: 349px;
+    left: 1105px;
+}
+
+.smm-1{
+    position: absolute;
+    top: 347px;
+    left: 309px;
+    left: 1145px;
+}
+
+.smm-2{
+    position: absolute;
+    top: 347px;
+    left: 309px;
+    left: 1185px;
+}
+
+.smm-3 {
+    position: absolute;
+    top: 347px;
+    left: 309px;
+    left: 1225px;
+}
+
+
+.footer-contact{
+    width: 280px;
 }
 
 .l-w{

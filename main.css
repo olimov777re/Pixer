@@ -64,6 +64,8 @@ img, input, label, button{
     align-items: center;
     justify-content: center; 
     margin-bottom: 15px;
+    position: fixed;
+    top: 20px;
 }
 nav{
     display: flex;
@@ -121,6 +123,7 @@ nav{
     text-align: center;
     border: 1px solid #1AAB7B;
 
+    z-index: 1;
 }
 
 .tel:hover{
@@ -209,6 +212,8 @@ nav{
     color: #FFFFFF;
 }
 
+
+
 .rasm1{
     position: absolute;
     top: 127px;
@@ -271,8 +276,6 @@ nav{
     border-radius: 6px;
     background: #1AAB7B;
     color: #FFFFFF;
-
-
 }
 
 .help-titles{
@@ -437,6 +440,7 @@ nav{
 .inp-w{
     background: #F2F4F6;
     width: 1008px;
+    height: 515px;
     opacity: 1;
     border-radius: 6px; 
     margin-left: 104px;
@@ -444,9 +448,9 @@ nav{
 
 form{
     padding-top: 64px;
-    margin-left: 390px;
     width: 500px;
     padding-bottom: 50px;
+    margin: 0 auto;
 }
 
 .lbl{
@@ -468,29 +472,43 @@ form{
 .inp{
     margin-bottom: 20px;
     padding: 10px;
+    text-decoration: none;
+    border: none;
+    width: 384px;;
+    border-bottom:1px solid #ddd;
+    padding:10px 0;
+    font-size:16px;
+    outline:none;
+    background:transparent;
+    margin-left: 68px;
 
 }
 
+.sel{
+    width: 384px;;
+    border:none;
+    border-bottom:1px solid #ddd;
+    padding:10px 0;
+    font-size:16px;
+    outline:none;
+    background:transparent;
+    margin-bottom: 17px;
+    margin-left: 68px;
+    color: #858EA1;
+}
+
 .btn{
-    width: 180px;
-    height: 59px;
-    top: 344px;
-    left: 414px;
-    opacity: 1;
-    gap: 10px;
-    border-radius: 6px;
-    padding:10px;
-    display: block;
-    background: #1AAB7B;
-    font-family: Plus Jakarta Sans;
-    font-weight: 700;
-    font-style: Bold;
-    font-size: 16px;
-    line-height: 120%;
-    letter-spacing: 0px;
-    text-align: center;
-    margin-bottom: 10px;
-    border: 1.5px solid #1AAB7B;
+    width:135px;
+    height:48px;
+    display:block;
+    margin:15px auto;
+    background:#22b07d;
+    color:#fff;
+    border:none;
+    border-radius:4px;
+    font-size:16px;
+    cursor:pointer;
+    transition:.3s;
 }
 .btn:hover{
     border: 1.5px solid #1AAB7B;
@@ -511,9 +529,9 @@ form{
     font-size: 16px;
     line-height: 150%;
     letter-spacing: 0px;
-    /* text-align: center; */
     color: #858EA1;
     width: 346px;
+    margin: 0 auto;
 }
 /* --------------Contact-------------------End------------------------- */
 
